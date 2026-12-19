@@ -1,0 +1,8 @@
+pyspark==4.3.0
+pandas==2.3.3
+numpy
+pyarrow
+scikit-learn
+requests
+folium
+jupyterlab
